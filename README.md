@@ -116,7 +116,7 @@ The text files are created or updated by the application when the corresponding 
 ### Compile
 
 ```bash
-gcc -std=c11 -Wall -Wextra -Wpedantic -pthread "whispering2.c" -o whispering_pages
+gcc -std=c11 -Wall -Wextra -Wpedantic -pthread "whispering_pages.c" -o whispering_pages
 ```
 
 ### Run
